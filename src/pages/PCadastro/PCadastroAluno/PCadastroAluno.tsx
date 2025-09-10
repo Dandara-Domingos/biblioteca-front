@@ -2,6 +2,7 @@ import Cabecalho from "../../../components/Cabecalho/Cabecalho";
 import FormAluno from "../../../components/Formularios/FormAluno/FormAluno";
 import Rodape from "../../../components/Rodape/Rodape";
 
+
 function PCadastroAluno() {
     return (
         <div className="pagina-grid">
